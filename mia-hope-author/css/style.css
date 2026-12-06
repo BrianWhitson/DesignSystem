@@ -751,6 +751,10 @@ cite {
   align-self: start;
 }
 
+.about-reader-card {
+  grid-column: 1 / -1;
+}
+
 .article-meta {
   color: var(--color-muted);
   font-weight: 800;
