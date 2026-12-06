@@ -292,12 +292,12 @@ p {
 }
 
 .hero-copy {
-  max-width: 860px;
+  max-width: 1040px;
   text-align: center;
 }
 
 .hero-illustration {
-  width: min(100%, 640px);
+  width: min(100%, 980px);
   margin: 0 auto 22px;
   border-radius: 10px;
 }
