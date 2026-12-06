@@ -444,6 +444,10 @@ button.button:hover {
   margin-bottom: 28px;
 }
 
+.section-heading-compact {
+  margin-bottom: 12px;
+}
+
 .card-grid {
   display: grid;
   gap: 22px;
