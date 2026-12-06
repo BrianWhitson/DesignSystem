@@ -287,13 +287,18 @@ p {
   align-items: center;
 }
 
+.hero-grid {
+  justify-items: center;
+}
+
 .hero-copy {
-  max-width: 720px;
+  max-width: 860px;
+  text-align: center;
 }
 
 .hero-illustration {
   width: min(100%, 640px);
-  margin-bottom: 22px;
+  margin: 0 auto 22px;
   border-radius: 10px;
 }
 
@@ -317,6 +322,7 @@ p {
 .button-row {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 13px;
   margin-top: 28px;
 }
@@ -887,10 +893,6 @@ cite {
     border: 0;
     background: transparent;
     box-shadow: none;
-  }
-
-  .hero-grid {
-    grid-template-columns: minmax(0, 1.08fr) minmax(320px, 0.72fr);
   }
 
   .hero {
