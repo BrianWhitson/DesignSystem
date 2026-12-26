@@ -47,6 +47,8 @@
     const coverSrc = getCoverSrc(book);
     const coverFallback = getCoverFallback(book);
     const displayTitle = options.useFeaturedLabel && book.featuredLabel ? book.featuredLabel : book.title;
+    const displayLink = options.useFeaturedUrl && book.featuredUrl ? book.featuredUrl : detailLink;
+    const detailLinkText = options.useFeaturedUrl && book.featuredUrl ? "View series page" : "Read book details";
     const metaList = options.hideMeta
       ? ""
       : `<ul class="meta-list" aria-label="Book details">
@@ -59,15 +61,15 @@
       <article class="book-card fade-in" data-genre="${window.Affiliate.escapeHtml(book.genre)}" data-title="${window.Affiliate.escapeHtml(displayTitle)}">
         <div class="book-body">
           ${metaList}
-          <h3><a href="${detailLink}">${window.Affiliate.escapeHtml(displayTitle)}</a></h3>
-          <a class="book-card-cover-link" href="${detailLink}" aria-label="View details for ${window.Affiliate.escapeHtml(displayTitle)}">
+          <h3><a href="${displayLink}">${window.Affiliate.escapeHtml(displayTitle)}</a></h3>
+          <a class="book-card-cover-link" href="${displayLink}" aria-label="${window.Affiliate.escapeHtml(detailLinkText)} for ${window.Affiliate.escapeHtml(displayTitle)}">
             <img class="book-cover" src="${window.Affiliate.escapeHtml(coverSrc)}" alt="Cover for ${window.Affiliate.escapeHtml(displayTitle)}" loading="lazy" width="480" height="720" onerror="this.onerror=null; this.src='${window.Affiliate.escapeHtml(coverFallback)}';">
           </a>
           <p>${window.Affiliate.escapeHtml(book.description)}</p>
           <ul class="tag-list" aria-label="Book themes">
             ${book.tags.map((tag) => `<li>${window.Affiliate.escapeHtml(tag)}</li>`).join("")}
           </ul>
-          <a class="book-detail-link" href="${detailLink}">Read book details</a>
+          <a class="book-detail-link" href="${displayLink}">${detailLinkText}</a>
           ${purchaseButton(book, buttonText)}
         </div>
       </article>
@@ -210,9 +212,9 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    window.Site.fetchJson("data/books.json?v=20261226-featured-card-labels")
+    window.Site.fetchJson("data/books.json?v=20261226-featured-series-links")
       .then((books) => {
-        renderBooks(books, "[data-featured-books]", { featuredOnly: true, useFeaturedLabel: true, hideMeta: true, buttonText: "Explore on Amazon" });
+        renderBooks(books, "[data-featured-books]", { featuredOnly: true, useFeaturedLabel: true, useFeaturedUrl: true, hideMeta: true, buttonText: "Explore on Amazon" });
         populateGenreFilter(books);
         initBookSearch(books);
         renderBookDetail(books);
