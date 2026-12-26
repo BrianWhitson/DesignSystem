@@ -464,6 +464,12 @@ button.button:hover {
   justify-content: start;
 }
 
+.featured-book-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: 16px;
+  justify-content: stretch;
+}
+
 .resource-grid,
 .recommendation-grid,
 .blog-grid {
@@ -513,6 +519,25 @@ button.button:hover {
   display: block;
   margin: 4px -22px 18px;
   background: var(--color-secondary);
+}
+
+.featured-book-grid .book-card h3 {
+  font-size: clamp(0.95rem, 1.2vw, 1.08rem);
+}
+
+.featured-book-grid .book-body {
+  padding: 18px;
+}
+
+.featured-book-grid .book-card-cover-link {
+  margin: 2px -14px 14px;
+  padding: 12px;
+}
+
+.featured-book-grid .book-cover {
+  width: 100%;
+  height: clamp(180px, 22vw, 230px);
+  object-fit: contain;
 }
 
 .book-body,
@@ -865,6 +890,12 @@ cite {
   transform: translateY(0);
 }
 
+@media (max-width: 599px) {
+  .featured-book-grid .book-cover {
+    height: min(80vw, 320px);
+  }
+}
+
 @media (min-width: 700px) {
   .controls {
     grid-template-columns: 1.5fr 0.75fr;
@@ -892,6 +923,10 @@ cite {
 }
 
 @media (min-width: 900px) {
+  .featured-book-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
   .nav-toggle {
     display: none;
   }
