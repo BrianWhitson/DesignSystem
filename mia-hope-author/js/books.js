@@ -210,7 +210,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    window.Site.fetchJson("data/books.json")
+    window.Site.fetchJson("data/books.json?v=20261226-featured-card-labels")
       .then((books) => {
         renderBooks(books, "[data-featured-books]", { featuredOnly: true, useFeaturedLabel: true, hideMeta: true, buttonText: "Explore on Amazon" });
         populateGenreFilter(books);
