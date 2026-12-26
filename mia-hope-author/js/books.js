@@ -47,15 +47,18 @@
     const coverSrc = getCoverSrc(book);
     const coverFallback = getCoverFallback(book);
     const displayTitle = options.useFeaturedLabel && book.featuredLabel ? book.featuredLabel : book.title;
+    const metaList = options.hideMeta
+      ? ""
+      : `<ul class="meta-list" aria-label="Book details">
+            <li class="pill">${window.Affiliate.escapeHtml(book.genre)}</li>
+            ${orderPill(book)}
+            ${releaseDatePill(book)}
+          </ul>`;
 
     return `
       <article class="book-card fade-in" data-genre="${window.Affiliate.escapeHtml(book.genre)}" data-title="${window.Affiliate.escapeHtml(displayTitle)}">
         <div class="book-body">
-          <ul class="meta-list" aria-label="Book details">
-            <li class="pill">${window.Affiliate.escapeHtml(book.genre)}</li>
-            ${orderPill(book)}
-            ${releaseDatePill(book)}
-          </ul>
+          ${metaList}
           <h3><a href="${detailLink}">${window.Affiliate.escapeHtml(displayTitle)}</a></h3>
           <a class="book-card-cover-link" href="${detailLink}" aria-label="View details for ${window.Affiliate.escapeHtml(displayTitle)}">
             <img class="book-cover" src="${window.Affiliate.escapeHtml(coverSrc)}" alt="Cover for ${window.Affiliate.escapeHtml(displayTitle)}" loading="lazy" width="480" height="720" onerror="this.onerror=null; this.src='${window.Affiliate.escapeHtml(coverFallback)}';">
@@ -209,7 +212,7 @@
   document.addEventListener("DOMContentLoaded", () => {
     window.Site.fetchJson("data/books.json")
       .then((books) => {
-        renderBooks(books, "[data-featured-books]", { featuredOnly: true, useFeaturedLabel: true, buttonText: "Explore on Amazon" });
+        renderBooks(books, "[data-featured-books]", { featuredOnly: true, useFeaturedLabel: true, hideMeta: true, buttonText: "Explore on Amazon" });
         populateGenreFilter(books);
         initBookSearch(books);
         renderBookDetail(books);
