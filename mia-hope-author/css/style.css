@@ -536,7 +536,7 @@ button.button:hover {
 
 .featured-book-grid .book-cover {
   width: 100%;
-  height: clamp(180px, 22vw, 230px);
+  height: clamp(210px, 25vw, 275px);
   object-fit: contain;
 }
 
