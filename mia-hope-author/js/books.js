@@ -55,6 +55,12 @@
     return link ? `<a href="${link}">${title}</a>` : title;
   }
 
+  function seriesBreadcrumb(book) {
+    const series = window.Affiliate.escapeHtml(book.series);
+    const link = seriesLinks[book.series];
+    return link ? `<a href="${link}">${series}</a>` : series;
+  }
+
   function bookCard(book, options = {}) {
     const buttonText = options.buttonText || "Buy on Amazon";
     const detailLink = getBookDetailLink(book);
@@ -220,7 +226,7 @@
     const coverSrc = getCoverSrc(book);
     const coverFallback = getCoverFallback(book);
     panel.innerHTML = `
-      <p class="breadcrumb"><a href="books.html">Books</a> / ${window.Affiliate.escapeHtml(book.title)}</p>
+      <p class="breadcrumb"><a href="index.html">Home</a> &gt; <a href="books.html">Books</a> &gt; ${seriesBreadcrumb(book)} &gt; ${window.Affiliate.escapeHtml(book.title)}</p>
       <div class="split-grid">
         <img class="book-cover" src="${window.Affiliate.escapeHtml(coverSrc)}" alt="Cover for ${window.Affiliate.escapeHtml(book.title)}" loading="eager" width="480" height="720" onerror="this.onerror=null; this.src='${window.Affiliate.escapeHtml(coverFallback)}';">
         <div>
@@ -269,7 +275,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    window.Site.fetchJson("data/books.json?v=20261228-grumpy-label")
+    window.Site.fetchJson("data/books.json?v=20261228-detail-breadcrumbs")
       .then((books) => {
         renderBooks(books, "[data-featured-books]", { featuredOnly: true, useFeaturedLabel: true, useFeaturedUrl: true, hideMeta: true, buttonText: "Explore on Amazon" });
         populateGenreFilter(books);
