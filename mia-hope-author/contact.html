@@ -42,8 +42,11 @@
 
       <section class="section">
         <div class="container contact-layout">
-          <form class="card fade-in" data-placeholder-form>
+          <form class="card fade-in" action="https://api.web3forms.com/submit" method="POST">
             <h2>Send a message</h2>
+            <input type="hidden" name="access_key" value="6977594f-624e-4b48-b8fa-71fa80a485e3">
+            <input type="hidden" name="subject" value="New message from Lucy Nell Publishing">
+            <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display: none;">
             <label class="field">
               <span>Name</span>
               <input type="text" name="name" autocomplete="name" required>
@@ -66,7 +69,7 @@
               <textarea name="message" required></textarea>
             </label>
             <button class="button" type="submit">Send Message</button>
-            <p class="form-note" data-form-status>This contact form is a front-end placeholder. For now, send updates to <a href="mailto:info@lucynellpublishing.com">info@lucynellpublishing.com</a>.</p>
+            <p class="form-note">Messages are sent through Web3Forms to the site inbox.</p>
           </form>
 
           <aside class="fade-in">
