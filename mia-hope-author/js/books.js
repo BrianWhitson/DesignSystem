@@ -126,8 +126,13 @@
     const filter = document.querySelector("[data-book-filter]");
     const target = document.querySelector("[data-books-grid]");
     const authorTabs = Array.from(document.querySelectorAll("[data-author-tab]"));
+    const authorSubline = document.querySelector("[data-author-tab-subline]");
     if (!target) return;
 
+    const authorSublines = {
+      "Mia Hope": "Clean and Wholesome Romance.",
+      "Lucy Wren": "Cozy Mysteries."
+    };
     let activeAuthor = authorTabs.find((tab) => tab.getAttribute("aria-selected") === "true")?.dataset.authorTab || "";
 
     function booksForActiveAuthor() {
@@ -141,6 +146,11 @@
       populateGenreFilter(authorBooks);
       const values = Array.from(filter.options).map((option) => option.value);
       filter.value = values.includes(currentValue) ? currentValue : "all";
+    }
+
+    function updateAuthorSubline() {
+      if (!authorSubline) return;
+      authorSubline.textContent = authorSublines[activeAuthor] || "";
     }
 
     function applyFilters() {
@@ -167,6 +177,7 @@
           item.classList.toggle("is-active", isActive);
           item.setAttribute("aria-selected", String(isActive));
         });
+        updateAuthorSubline();
         updateGenreOptions(booksForActiveAuthor());
         applyFilters();
       });
@@ -174,6 +185,7 @@
 
     if (search) search.addEventListener("input", applyFilters);
     if (filter) filter.addEventListener("change", applyFilters);
+    updateAuthorSubline();
     updateGenreOptions(booksForActiveAuthor());
     applyFilters();
   }

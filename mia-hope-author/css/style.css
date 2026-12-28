@@ -458,7 +458,7 @@ button.button:hover {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin: 0 0 18px;
+  margin: 0 0 10px;
 }
 
 .author-tab {
@@ -484,6 +484,13 @@ button.button:hover {
   border-color: var(--color-accent-dark);
   background: var(--color-accent-dark);
   color: #ffffff;
+}
+
+.author-tab-subline {
+  margin: 0 0 18px;
+  color: var(--color-muted);
+  font-size: clamp(1.02rem, 2.4vw, 1.18rem);
+  font-weight: 800;
 }
 
 .card-grid {
@@ -833,8 +840,20 @@ cite {
   padding: 72px 0 18px;
 }
 
+.books-page-hero {
+  padding-bottom: 4px;
+}
+
+.books-page-hero .lead {
+  margin-bottom: 0;
+}
+
 .page-hero + .section {
   padding-top: 32px;
+}
+
+.page-hero + .books-catalog-section {
+  padding-top: 8px;
 }
 
 .breadcrumb {
