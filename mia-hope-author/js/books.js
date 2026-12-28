@@ -135,11 +135,11 @@
   function renderBookGroups(books) {
     return groupBooksBySeries(books).map((group) => `
       <section class="book-series-group fade-in">
-        ${seriesBanner(group)}
         <div class="book-series-heading">
           <h3>${seriesHeading(group)}</h3>
           <p>${group.books.length} ${group.books.length === 1 ? "title" : "titles"} in reading order.</p>
         </div>
+        ${seriesBanner(group)}
         <div class="card-grid book-grid">
           ${[...group.books].sort((a, b) => (a.seriesOrder ?? 999) - (b.seriesOrder ?? 999)).map((book) => bookCard(book)).join("")}
         </div>
@@ -300,7 +300,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    window.Site.fetchJson("data/books.json?v=20261228-hope-banner")
+    window.Site.fetchJson("data/books.json?v=20261228-banner-order")
       .then((books) => {
         renderBooks(books, "[data-featured-books]", { featuredOnly: true, useFeaturedLabel: true, useFeaturedUrl: true, hideMeta: true, buttonText: "Explore on Amazon" });
         populateGenreFilter(books);
