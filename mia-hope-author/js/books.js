@@ -50,9 +50,17 @@
   };
 
   const seriesBanners = {
+    "Hope Ranch Series": {
+      src: "images/series/hope-ranch-banner.jpg",
+      alt: "Hope Ranch Series banner",
+      width: 1024,
+      height: 595
+    },
     "Mystic Falls Cozy Mysteries": {
       src: "images/series/mystic-falls-banner.jpg",
-      alt: "Mystic Falls Cozy Mysteries banner"
+      alt: "Mystic Falls Cozy Mysteries banner",
+      width: 1024,
+      height: 341
     }
   };
 
@@ -73,7 +81,7 @@
     if (!banner) return "";
 
     return `
-      <img class="book-series-banner" src="${window.Affiliate.escapeHtml(banner.src)}" alt="${window.Affiliate.escapeHtml(banner.alt)}" loading="lazy" width="1024" height="341">
+      <img class="book-series-banner" src="${window.Affiliate.escapeHtml(banner.src)}" alt="${window.Affiliate.escapeHtml(banner.alt)}" loading="lazy" width="${banner.width}" height="${banner.height}">
     `;
   }
 
@@ -292,7 +300,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    window.Site.fetchJson("data/books.json?v=20261228-mystic-banner")
+    window.Site.fetchJson("data/books.json?v=20261228-hope-banner")
       .then((books) => {
         renderBooks(books, "[data-featured-books]", { featuredOnly: true, useFeaturedLabel: true, useFeaturedUrl: true, hideMeta: true, buttonText: "Explore on Amazon" });
         populateGenreFilter(books);
