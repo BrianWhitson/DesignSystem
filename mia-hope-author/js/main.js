@@ -114,6 +114,12 @@
     });
   }
 
+  function initFormRedirects() {
+    $$("input[name='redirect'][data-redirect-path]").forEach((input) => {
+      input.value = new URL(input.dataset.redirectPath, window.location.href).href;
+    });
+  }
+
   function renderTestimonials() {
     const target = $("[data-testimonials]");
     if (!target) return;
@@ -145,23 +151,23 @@
   }
 
   function addBaseSchema() {
-    injectJsonLd("schema-author", {
+    injectJsonLd("schema-organization", {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Mia Hope",
-      "url": "https://www.miahopeauthor.com/",
-      "description": "Mia Hope writes contemporary romance novels with relatable characters, vulnerable heroes, and strong heroines.",
+      "@type": "Organization",
+      "name": "Lucy Nell Publishing",
+      "url": "https://www.lucynellpublishing.com/",
+      "description": "Lucy Nell Publishing is an independent publishing brand for books, reader resources, and thoughtful recommendations.",
       "sameAs": []
     });
 
     injectJsonLd("schema-website", {
       "@context": "https://schema.org",
       "@type": "WebSite",
-      "name": "Mia Hope Author",
-      "url": "https://www.miahopeauthor.com/",
+      "name": "Lucy Nell Publishing",
+      "url": "https://www.lucynellpublishing.com/",
       "potentialAction": {
         "@type": "SearchAction",
-        "target": "https://www.miahopeauthor.com/blog.html?search={search_term_string}",
+        "target": "https://www.lucynellpublishing.com/blog.html?search={search_term_string}",
         "query-input": "required name=search_term_string"
       }
     });
@@ -173,6 +179,7 @@
     initBackToTop();
     initReadingProgress();
     initRevealAnimations();
+    initFormRedirects();
     initForms();
     renderTestimonials();
     addBaseSchema();
