@@ -723,6 +723,105 @@
     ]
   },
   {
+    "id": "mesquite-ridge-book-1",
+    "title": "Mesquite Ridge Book 1",
+    "subtitle": "A Mesquite Ridge Series placeholder (Book 1)",
+    "series": "Mesquite Ridge Series",
+    "seriesOrder": 1,
+    "seriesOrderLabel": "Book 1",
+    "genre": "Clean and Wholesome Romance",
+    "author": "Mia Hope",
+    "amazonLink": "",
+    "description": "Cover and book details pending.",
+    "content": [
+      "Cover and book details pending."
+    ],
+    "tags": [
+      "Mesquite Ridge",
+      "Clean Romance",
+      "Placeholder"
+    ],
+    "cover": "images/book-placeholder-1.svg",
+    "fallbackCover": "images/book-placeholder-1.svg",
+    "affiliateDisclosure": false,
+    "featured": false,
+    "releaseDate": "",
+    "longDescription": "Cover and book details pending.",
+    "reviews": [
+      {
+        "quote": "Reader reviews and editorial notes can be added here once approved.",
+        "source": "Placeholder"
+      }
+    ],
+    "purchaseOptions": []
+  },
+  {
+    "id": "mesquite-ridge-book-2",
+    "title": "Mesquite Ridge Book 2",
+    "subtitle": "A Mesquite Ridge Series placeholder (Book 2)",
+    "series": "Mesquite Ridge Series",
+    "seriesOrder": 2,
+    "seriesOrderLabel": "Book 2",
+    "genre": "Clean and Wholesome Romance",
+    "author": "Mia Hope",
+    "amazonLink": "",
+    "description": "Cover and book details pending.",
+    "content": [
+      "Cover and book details pending."
+    ],
+    "tags": [
+      "Mesquite Ridge",
+      "Clean Romance",
+      "Placeholder"
+    ],
+    "cover": "images/book-placeholder-2.svg",
+    "fallbackCover": "images/book-placeholder-2.svg",
+    "affiliateDisclosure": false,
+    "featured": false,
+    "releaseDate": "",
+    "longDescription": "Cover and book details pending.",
+    "reviews": [
+      {
+        "quote": "Reader reviews and editorial notes can be added here once approved.",
+        "source": "Placeholder"
+      }
+    ],
+    "purchaseOptions": []
+  },
+  {
+    "id": "mesquite-ridge-book-3",
+    "title": "Mesquite Ridge Book 3",
+    "subtitle": "A Mesquite Ridge Series placeholder (Book 3)",
+    "series": "Mesquite Ridge Series",
+    "seriesOrder": 3,
+    "seriesOrderLabel": "Book 3",
+    "genre": "Clean and Wholesome Romance",
+    "author": "Mia Hope",
+    "amazonLink": "",
+    "description": "Cover and book details pending.",
+    "content": [
+      "Cover and book details pending."
+    ],
+    "tags": [
+      "Mesquite Ridge",
+      "Clean Romance",
+      "Placeholder"
+    ],
+    "cover": "images/book-placeholder-3.svg",
+    "fallbackCover": "images/book-placeholder-3.svg",
+    "affiliateDisclosure": false,
+    "featured": false,
+    "releaseDate": "",
+    "longDescription": "Cover and book details pending.",
+    "reviews": [
+      {
+        "quote": "Reader reviews and editorial notes can be added here once approved.",
+        "source": "Placeholder"
+      }
+    ],
+    "purchaseOptions": []
+  },
+  {
     "id": "the-first-trail",
     "title": "The First Trail",
     "subtitle": "A Mystic Falls Cozy Mystery Series Prequel",

@@ -269,7 +269,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    window.Site.fetchJson("data/books.json?v=20261228-lucy-order")
+    window.Site.fetchJson("data/books.json?v=20261228-mesquite-placeholders")
       .then((books) => {
         renderBooks(books, "[data-featured-books]", { featuredOnly: true, useFeaturedLabel: true, useFeaturedUrl: true, hideMeta: true, buttonText: "Explore on Amazon" });
         populateGenreFilter(books);
