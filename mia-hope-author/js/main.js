@@ -114,6 +114,12 @@
     });
   }
 
+  function initFormRedirects() {
+    $$("input[name='redirect'][data-redirect-path]").forEach((input) => {
+      input.value = new URL(input.dataset.redirectPath, window.location.href).href;
+    });
+  }
+
   function renderTestimonials() {
     const target = $("[data-testimonials]");
     if (!target) return;
@@ -173,6 +179,7 @@
     initBackToTop();
     initReadingProgress();
     initRevealAnimations();
+    initFormRedirects();
     initForms();
     renderTestimonials();
     addBaseSchema();
