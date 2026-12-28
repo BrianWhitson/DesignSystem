@@ -125,12 +125,29 @@
     const search = document.querySelector("[data-book-search]");
     const filter = document.querySelector("[data-book-filter]");
     const target = document.querySelector("[data-books-grid]");
+    const authorTabs = Array.from(document.querySelectorAll("[data-author-tab]"));
     if (!target) return;
+
+    let activeAuthor = authorTabs.find((tab) => tab.getAttribute("aria-selected") === "true")?.dataset.authorTab || "";
+
+    function booksForActiveAuthor() {
+      return activeAuthor ? books.filter((book) => book.author === activeAuthor) : books;
+    }
+
+    function updateGenreOptions(authorBooks) {
+      if (!filter) return;
+
+      const currentValue = filter.value || "all";
+      populateGenreFilter(authorBooks);
+      const values = Array.from(filter.options).map((option) => option.value);
+      filter.value = values.includes(currentValue) ? currentValue : "all";
+    }
 
     function applyFilters() {
       const query = (search && search.value ? search.value : "").toLowerCase().trim();
       const genre = filter && filter.value ? filter.value : "all";
-      const filtered = books.filter((book) => {
+      const authorBooks = booksForActiveAuthor();
+      const filtered = authorBooks.filter((book) => {
         const matchesQuery = !query || `${book.title} ${book.description} ${book.genre} ${book.tags.join(" ")}`.toLowerCase().includes(query);
         const matchesGenre = genre === "all" || book.genre === genre;
         return matchesQuery && matchesGenre;
@@ -138,12 +155,26 @@
 
       target.innerHTML = filtered.length
         ? renderBookGroups(filtered)
-        : '<p class="empty-state">No books match that search yet. Try a different keyword or genre.</p>';
+        : `<p class="empty-state">No ${window.Affiliate.escapeHtml(activeAuthor || "selected author")} books match that search yet. Try a different keyword or genre.</p>`;
       window.Site.initRevealAnimations();
     }
 
+    authorTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        activeAuthor = tab.dataset.authorTab || "";
+        authorTabs.forEach((item) => {
+          const isActive = item === tab;
+          item.classList.toggle("is-active", isActive);
+          item.setAttribute("aria-selected", String(isActive));
+        });
+        updateGenreOptions(booksForActiveAuthor());
+        applyFilters();
+      });
+    });
+
     if (search) search.addEventListener("input", applyFilters);
     if (filter) filter.addEventListener("change", applyFilters);
+    updateGenreOptions(booksForActiveAuthor());
     applyFilters();
   }
 
