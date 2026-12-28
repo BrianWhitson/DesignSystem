@@ -726,7 +726,7 @@
     "id": "the-first-trail",
     "title": "The First Trail",
     "subtitle": "A Mystic Falls Cozy Mystery Series Prequel",
-    "series": "The Mystic Falls Cozy Mystery Series",
+    "series": "Mystic Falls Cozy Mysteries",
     "seriesOrder": 0,
     "seriesOrderLabel": "Prequel",
     "genre": "Cozy Mystery",
@@ -762,39 +762,34 @@
   },
   {
     "id": "the-handymans-list",
-    "title": "The Handyman's List",
+    "title": "The Handyman's List: Murder at Mystic Falls",
     "subtitle": "A Mystic Falls Cozy Mystery (Book 1)",
-    "series": "The Mystic Falls Cozy Mystery Series",
+    "series": "Mystic Falls Cozy Mysteries",
     "seriesOrder": 1,
     "seriesOrderLabel": "Book 1",
     "genre": "Cozy Mystery",
     "author": "Lucy Wren",
     "amazonLink": "https://www.amazon.com/ebook/dp/B0H28KLHH5",
-    "description": "I came to the North Carolina mountains for a reset. Quiet town. Clean slate. Walk the dog. Read a book. Be no one for a few days.",
+    "description": "Ellie Whit comes to the North Carolina mountains looking for a quiet reset and gets anything but when her search-and-rescue-trained Boykin Spaniel finds a body. One discovery pulls Ellie into Sheriff Deen Lee's investigation and a quiet town that has been keeping secrets much longer than anyone realized.",
     "content": [
-      "I came to the North Carolina mountains for a reset. Quiet town. Clean slate. Walk the dog. Read a book. Be no one for a few days.",
-      "Instead, my dog found a body.",
-      "Abby, my Boykin Spaniel, is search-and-rescue trained, and when she locks onto something, I trust it. What I didn't expect was for that one discovery to pull me into an investigation with Sheriff Deen Lee, and into the quiet, careful work a local handyman had been doing in pencil, in a notebook, under a stack of dish towels. The work he didn't get to finish.",
-      "The sheriff is short-handed. The innkeeper has been writing things down for thirty years. The daughter is coming home for the first time in fifteen.",
-      "Now I'm in it, with a sheriff who doesn't miss much and a dog who misses nothing, and a town that has been keeping a quiet secret a great deal longer than anyone realized.",
-      "I came here for a vacation.",
-      "I am beginning to suspect I came here for something else.",
-      "The Handyman’s List is a prequel novella to the Mystic Falls Mysteries series. It can be read as a standalone or as an introduction to the quiet town and characters of Mystic Falls, North Carolina.",
-      "The first Mystic Falls Mystery."
+      "Ellie Whit comes to Mystic Falls for a quiet vacation, a clean slate, and a few peaceful days with her Boykin Spaniel, Abby. Instead, her search-and-rescue dog finds a body, drawing Ellie into an investigation with Sheriff Deen Lee and the unfinished work of a local handyman who had been quietly writing things down. Ellie came to the mountains hoping to be no one for a while. Mystic Falls may have other plans for her."
     ],
     "tags": [
       "Mystic Falls",
       "Cozy Mystery",
+      "Small Town Mystery",
+      "Amateur Sleuth",
+      "Dog Mystery",
       "Boykin Spaniel",
-      "North Carolina Mountains",
-      "Prequel Novella"
+      "Appalachian Mystery",
+      "Series A+"
     ],
     "cover": "images/books/the-handymans-list.jpg",
     "fallbackCover": "images/book-placeholder-3.svg",
     "affiliateDisclosure": true,
     "featured": false,
     "releaseDate": "",
-    "longDescription": "I came to the North Carolina mountains for a reset. Quiet town. Clean slate. Walk the dog. Read a book. Be no one for a few days. Instead, my dog found a body.",
+    "longDescription": "Ellie Whit comes to Mystic Falls for a quiet vacation, a clean slate, and a few peaceful days with her Boykin Spaniel, Abby. Instead, her search-and-rescue dog finds a body, drawing Ellie into an investigation with Sheriff Deen Lee and the unfinished work of a local handyman who had been quietly writing things down. Ellie came to the mountains hoping to be no one for a while. Mystic Falls may have other plans for her.",
     "reviews": [
       {
         "quote": "Reader reviews and editorial notes can be added here once approved.",
@@ -811,28 +806,33 @@
   {
     "id": "the-innkeepers-ledger",
     "title": "The Innkeeper's Ledger",
-    "subtitle": "A Mystic Falls Cozy Mystery (Book 2)",
-    "series": "The Mystic Falls Cozy Mystery Series",
-    "seriesOrder": 2,
-    "seriesOrderLabel": "Book 2",
+    "subtitle": "A Mystic Falls Cozy Mystery (Book 3)",
+    "series": "Mystic Falls Cozy Mysteries",
+    "seriesOrder": 3,
+    "seriesOrderLabel": "Book 3",
     "genre": "Cozy Mystery",
     "author": "Lucy Wren",
     "amazonLink": "https://www.amazon.com/ebook/dp/B0H6KRF93B",
-    "description": "Book details are coming soon. This title is included here so the series order matches Lucy Nell Publishing's current catalog framework.",
+    "description": "A longtime guest at the Mystic Falls Inn dies of what appears to be a heart attack, but one small detail tells Ellie something is wrong. Eleanor Pruitt spent thirty-eight years returning to Mystic Falls in search of the truth about the man she loved, and this time she may have gotten close enough to die for it.",
     "content": [
-      "Book details are coming soon. This title is included here so the series order matches Lucy Nell Publishing's current catalog framework."
+      "For thirty-eight years, Eleanor Pruitt returned to the Mystic Falls Inn during the same week in October, quietly searching for the truth about the young man she loved and lost. When Eleanor dies in her room, one tiny detail convinces Ellie Whit that it wasn't the heart attack everyone believes. With Abby close by and Sheriff Deen Lee finally asking Ellie to dinner, a decades-old mystery is about to become dangerously present."
     ],
     "tags": [
-      "Cozy Mystery",
       "Mystic Falls",
-      "Small Town"
+      "Cozy Mystery",
+      "Small Town Mystery",
+      "Amateur Sleuth",
+      "Dog Mystery",
+      "Boykin Spaniel",
+      "Appalachian Mystery",
+      "Series A+"
     ],
     "cover": "images/books/the-innkeepers-ledger.jpg",
     "fallbackCover": "images/book-placeholder-1.svg",
     "affiliateDisclosure": true,
     "featured": false,
     "releaseDate": "",
-    "longDescription": "Book details are coming soon. This title is included here so the series order matches Lucy Nell Publishing's current catalog framework.",
+    "longDescription": "For thirty-eight years, Eleanor Pruitt returned to the Mystic Falls Inn during the same week in October, quietly searching for the truth about the young man she loved and lost. When Eleanor dies in her room, one tiny detail convinces Ellie Whit that it wasn't the heart attack everyone believes. With Abby close by and Sheriff Deen Lee finally asking Ellie to dinner, a decades-old mystery is about to become dangerously present.",
     "reviews": [
       {
         "quote": "Reader reviews and editorial notes can be added here once approved.",
@@ -849,28 +849,33 @@
   {
     "id": "the-caretakers-cabin",
     "title": "The Caretaker's Cabin",
-    "subtitle": "A Mystic Falls Cozy Mystery (Book 3)",
-    "series": "The Mystic Falls Cozy Mystery Series",
-    "seriesOrder": 3,
-    "seriesOrderLabel": "Book 3",
+    "subtitle": "A Mystic Falls Cozy Mystery (Book 2)",
+    "series": "Mystic Falls Cozy Mysteries",
+    "seriesOrder": 2,
+    "seriesOrderLabel": "Book 2",
     "genre": "Cozy Mystery",
     "author": "Lucy Wren",
     "amazonLink": "https://www.amazon.com/dp/B0HCPZF2CM",
-    "description": "Book details are coming soon. This title is included here so the series order matches Lucy Nell Publishing's current catalog framework.",
+    "description": "A man lies dead beneath a foot of snow at a Christmas tree farm, but the bare, dry ground beneath his body tells Ellie Whit he died somewhere else. While Mystic Falls settles on the gentlest man on the mountain as its killer, Ellie and Abby follow the trail somebody deliberately left behind.",
     "content": [
-      "Book details are coming soon. This title is included here so the series order matches Lucy Nell Publishing's current catalog framework."
+      "Wade Ackerman appears to have frozen to death beneath a foot of mountain snow, but the dry ground beneath his body tells Ellie Whit a different story. Someone moved Wade after he died, then left a trail pointing toward a man the town is ready to condemn. Ellie spent six years learning to read the ground, and with Abby beside her, she intends to find out who laid that trail and why."
     ],
     "tags": [
-      "Cozy Mystery",
       "Mystic Falls",
-      "Cabin Mystery"
+      "Cozy Mystery",
+      "Small Town Mystery",
+      "Amateur Sleuth",
+      "Dog Mystery",
+      "Boykin Spaniel",
+      "Appalachian Mystery",
+      "Series A+"
     ],
     "cover": "images/books/the-caretakers-cabin.jpg",
     "fallbackCover": "images/book-placeholder-2.svg",
     "affiliateDisclosure": true,
     "featured": false,
     "releaseDate": "",
-    "longDescription": "Book details are coming soon. This title is included here so the series order matches Lucy Nell Publishing's current catalog framework.",
+    "longDescription": "Wade Ackerman appears to have frozen to death beneath a foot of mountain snow, but the dry ground beneath his body tells Ellie Whit a different story. Someone moved Wade after he died, then left a trail pointing toward a man the town is ready to condemn. Ellie spent six years learning to read the ground, and with Abby beside her, she intends to find out who laid that trail and why.",
     "reviews": [
       {
         "quote": "Reader reviews and editorial notes can be added here once approved.",
@@ -888,27 +893,32 @@
     "id": "the-last-waystation",
     "title": "The Last Waystation",
     "subtitle": "A Mystic Falls Cozy Mystery (Book 4)",
-    "series": "The Mystic Falls Cozy Mystery Series",
+    "series": "Mystic Falls Cozy Mysteries",
     "seriesOrder": 4,
     "seriesOrderLabel": "Book 4",
     "genre": "Cozy Mystery",
     "author": "Lucy Wren",
     "amazonLink": "https://www.amazon.com/dp/B0H4NHNTJ3",
-    "description": "Book details are coming soon. This title is included here so the series order matches Lucy Nell Publishing's current catalog framework.",
+    "description": "A man turns up dead in the barn of an old mountain property Mystic Falls spent forty years trying to forget. Ellie and Abby follow the trail from his murder to missing money, an old criminal network, and a wrong the county once found more convenient to leave buried.",
     "content": [
-      "Book details are coming soon. This title is included here so the series order matches Lucy Nell Publishing's current catalog framework."
+      "Ellie Whit came to Mystic Falls hoping to leave the darkest part of search and rescue behind. Two and a half years later, she has a home, a community, and Sheriff Deen Lee hanging his hat by the door. Then a man is found dead at an abandoned mountain waystation, drawing Ellie and Abby into a trail of hidden money, old crimes, and a network the county believed was gone for good."
     ],
     "tags": [
-      "Cozy Mystery",
       "Mystic Falls",
-      "Small Town Mystery"
+      "Cozy Mystery",
+      "Small Town Mystery",
+      "Amateur Sleuth",
+      "Dog Mystery",
+      "Boykin Spaniel",
+      "Appalachian Mystery",
+      "Series A+"
     ],
     "cover": "images/books/the-last-waystation.jpg",
     "fallbackCover": "images/book-placeholder-3.svg",
     "affiliateDisclosure": true,
     "featured": false,
     "releaseDate": "",
-    "longDescription": "Book details are coming soon. This title is included here so the series order matches Lucy Nell Publishing's current catalog framework.",
+    "longDescription": "Ellie Whit came to Mystic Falls hoping to leave the darkest part of search and rescue behind. Two and a half years later, she has a home, a community, and Sheriff Deen Lee hanging his hat by the door. Then a man is found dead at an abandoned mountain waystation, drawing Ellie and Abby into a trail of hidden money, old crimes, and a network the county believed was gone for good.",
     "reviews": [
       {
         "quote": "Reader reviews and editorial notes can be added here once approved.",
@@ -926,27 +936,32 @@
     "id": "the-craftsmans-mark",
     "title": "The Craftsman's Mark",
     "subtitle": "A Mystic Falls Cozy Mystery (Book 5)",
-    "series": "The Mystic Falls Cozy Mystery Series",
+    "series": "Mystic Falls Cozy Mysteries",
     "seriesOrder": 5,
     "seriesOrderLabel": "Book 5",
     "genre": "Cozy Mystery",
     "author": "Lucy Wren",
     "amazonLink": "https://www.amazon.com/dp/B0HK5GF9H8",
-    "description": "Book details are coming soon. This title is included here so the series order matches Lucy Nell Publishing's current catalog framework.",
+    "description": "Mysterious marks uncovered during the restoration of historic Morgan House lead Ellie, Abby, and craftsman Ben Caldwell beneath the old house. There, a forgotten chamber may finally reveal what happened to Thomas Mercer, a young carpenter who vanished decades ago.",
     "content": [
-      "Book details are coming soon. This title is included here so the series order matches Lucy Nell Publishing's current catalog framework."
+      "The restoration of historic Morgan House is supposed to give writer Ellie Whit a story, not another mystery. But strange marks in the old woodwork lead Ellie, Abby, and restoration craftsman Ben Caldwell to a forgotten chamber and the story of Thomas Mercer, a young carpenter who vanished decades ago. Someone tried to bury what happened to Thomas, but the marks he left behind may finally bring him home."
     ],
     "tags": [
-      "Cozy Mystery",
       "Mystic Falls",
-      "Craftsman Mystery"
+      "Cozy Mystery",
+      "Small Town Mystery",
+      "Amateur Sleuth",
+      "Dog Mystery",
+      "Boykin Spaniel",
+      "Appalachian Mystery",
+      "Series A+"
     ],
     "cover": "images/books/the-craftsmans-mark.jpg",
     "fallbackCover": "images/book-placeholder-1.svg",
     "affiliateDisclosure": true,
     "featured": false,
     "releaseDate": "",
-    "longDescription": "Book details are coming soon. This title is included here so the series order matches Lucy Nell Publishing's current catalog framework.",
+    "longDescription": "The restoration of historic Morgan House is supposed to give writer Ellie Whit a story, not another mystery. But strange marks in the old woodwork lead Ellie, Abby, and restoration craftsman Ben Caldwell to a forgotten chamber and the story of Thomas Mercer, a young carpenter who vanished decades ago. Someone tried to bury what happened to Thomas, but the marks he left behind may finally bring him home.",
     "reviews": [
       {
         "quote": "Reader reviews and editorial notes can be added here once approved.",
@@ -962,29 +977,34 @@
   },
   {
     "id": "the-trail-she-left",
-    "title": "The Trail She Left",
+    "title": "The Trail She Left Behind",
     "subtitle": "A Mystic Falls Cozy Mystery (Book 6)",
-    "series": "The Mystic Falls Cozy Mystery Series",
+    "series": "Mystic Falls Cozy Mysteries",
     "seriesOrder": 6,
     "seriesOrderLabel": "Book 6",
     "genre": "Cozy Mystery",
     "author": "Lucy Wren",
     "amazonLink": "https://www.amazon.com/dp/B0HKHZ497Z",
-    "description": "Book details are coming soon. This title is included here so the series order matches Lucy Nell Publishing's current catalog framework.",
+    "description": "When Nora Bell disappears, Ellie Whit and her search-trained Boykin Spaniel, Abby, follow the clues she left behind. But Nora's trail soon reaches into the past and another woman's unfinished story.",
     "content": [
-      "Book details are coming soon. This title is included here so the series order matches Lucy Nell Publishing's current catalog framework."
+      "Nora Bell has disappeared, leaving her phone and purse behind but a careful trail of clues for someone to follow. Ellie Whit and Abby take up that trail through the mountains of Mystic Falls, only to discover that Nora's story is tangled with Rachel's, a woman from the past whose disappearance was never truly put to rest. Two women. Two trails. And a truth someone hoped would never be found."
     ],
     "tags": [
-      "Cozy Mystery",
       "Mystic Falls",
-      "Trail Mystery"
+      "Cozy Mystery",
+      "Small Town Mystery",
+      "Amateur Sleuth",
+      "Dog Mystery",
+      "Boykin Spaniel",
+      "Appalachian Mystery",
+      "Series A+"
     ],
     "cover": "images/books/the-trail-she-left.jpg",
     "fallbackCover": "images/book-placeholder-2.svg",
     "affiliateDisclosure": true,
     "featured": false,
     "releaseDate": "",
-    "longDescription": "Book details are coming soon. This title is included here so the series order matches Lucy Nell Publishing's current catalog framework.",
+    "longDescription": "Nora Bell has disappeared, leaving her phone and purse behind but a careful trail of clues for someone to follow. Ellie Whit and Abby take up that trail through the mountains of Mystic Falls, only to discover that Nora's story is tangled with Rachel's, a woman from the past whose disappearance was never truly put to rest. Two women. Two trails. And a truth someone hoped would never be found.",
     "reviews": [
       {
         "quote": "Reader reviews and editorial notes can be added here once approved.",

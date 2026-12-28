@@ -41,6 +41,20 @@
       : '<p class="form-note stack-top">Amazon link pending for this title.</p>';
   }
 
+  const seriesLinks = {
+    "The Grumpy Chef Series - Clean and Wholesome Romance": "books/grumpy-chef-series.html",
+    "Love is Wating Series": "books/love-is-wating-series.html",
+    "Hope Ranch Series": "books/hope-ranch-series.html",
+    "Mesquite Ridge Series": "books/mesquite-ridge-series.html",
+    "Mystic Falls Cozy Mysteries": "books/mystic-falls-cozy-mysteries.html"
+  };
+
+  function seriesHeading(group) {
+    const title = window.Affiliate.escapeHtml(group.series);
+    const link = seriesLinks[group.series];
+    return link ? `<a href="${link}">${title}</a>` : title;
+  }
+
   function bookCard(book, options = {}) {
     const buttonText = options.buttonText || "Buy on Amazon";
     const detailLink = getBookDetailLink(book);
@@ -92,11 +106,11 @@
     return groupBooksBySeries(books).map((group) => `
       <section class="book-series-group fade-in">
         <div class="book-series-heading">
-          <h3>${window.Affiliate.escapeHtml(group.series)}</h3>
+          <h3>${seriesHeading(group)}</h3>
           <p>${group.books.length} ${group.books.length === 1 ? "title" : "titles"} in reading order.</p>
         </div>
         <div class="card-grid book-grid">
-          ${group.books.map((book) => bookCard(book)).join("")}
+          ${[...group.books].sort((a, b) => (a.seriesOrder ?? 999) - (b.seriesOrder ?? 999)).map((book) => bookCard(book)).join("")}
         </div>
       </section>
     `).join("");
@@ -255,7 +269,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    window.Site.fetchJson("data/books.json?v=20261226-featured-series-links")
+    window.Site.fetchJson("data/books.json?v=20261228-mystic-falls")
       .then((books) => {
         renderBooks(books, "[data-featured-books]", { featuredOnly: true, useFeaturedLabel: true, useFeaturedUrl: true, hideMeta: true, buttonText: "Explore on Amazon" });
         populateGenreFilter(books);
